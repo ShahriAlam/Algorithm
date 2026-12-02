@@ -12,6 +12,7 @@ A collection of different **Data Structures and Algorithms** implemented in **C+
 - Warshall's Algorithm
 - Kruskal's Algorithm
 - Graph Connectivity
+- LCS Algorithm
 - More algorithms will be added over time.
 
 ## Language
