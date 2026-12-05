@@ -13,6 +13,7 @@ A collection of different **Data Structures and Algorithms** implemented in **C+
 - Kruskal's Algorithm
 - Graph Connectivity
 - LCS Algorithm
+- N Queen Problem
 - More algorithms will be added over time.
 
 ## Language
